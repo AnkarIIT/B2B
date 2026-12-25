@@ -4,7 +4,7 @@ Items below **must not be assumed** and must be verified against official docume
 
 ## 1. Infrastructure & Auth
 - [ ] Cloud SQL for PostgreSQL Developer Edition (`asia-southeast1`) free-tier eligibility, storage/compute limits, and idle/billing terms.
-- [ ] Cloud Run / AI Studio hosting limits, egress costs, and production scaling pricing.
+- [ ] Cloud Run hosting limits, egress costs, and production scaling pricing.
 - [ ] Firebase Authentication quotas, Google Sign-In OAuth consent screen verification requirements, and TOTP MFA pricing/availability.
 
 ## 2. Data Sources
