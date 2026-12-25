@@ -33,7 +33,7 @@ React 19 + Vite + Tailwind CSS v4 · Express + TypeScript (tsx) · PostgreSQL vi
 
 - Node.js 18+
 - A PostgreSQL database (schema: 16 tables defined in [`src/db/schema.ts`](src/db/schema.ts) — apply it with Drizzle Kit before first run)
-- A Firebase project for Google Sign-In (the public client config lives in [`firebase.config.json`](firebase.config.json))
+- A Firebase project for Google Sign-In (set the `VITE_FIREBASE_*` variables in `.env`; never commit concrete key values)
 - Optional: a Gemini API key, a local [Ollama](https://ollama.com) install, Google service-account credentials for Sheets, Telegram bot credentials
 
 ## Quickstart
