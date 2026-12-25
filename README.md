@@ -1,12 +1,6 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# B2B Sales Intelligence Engine
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/fb079ca0-d347-4764-80a5-61d4eb7ba84c
+Private, invite-only B2B sales intelligence and market opportunity discovery platform with deterministic scoring, evidence-backed audits, and strict cost controls.
 
 ## Run Locally
 
@@ -15,6 +9,6 @@ View your app in AI Studio: https://ai.studio/apps/fb079ca0-d347-4764-80a5-61d4e
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+2. Copy [.env.example](.env.example) to `.env` and set `GEMINI_API_KEY` to your Gemini API key (paid AI calls stay blocked until the budget is explicitly unlocked in Settings)
 3. Run the app:
    `npm run dev`
