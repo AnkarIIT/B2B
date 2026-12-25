@@ -1,0 +1,6 @@
+{
+  "name": "B2B Sales Intelligence Engine",
+  "description": "Private, invite-only B2B sales intelligence and market opportunity discovery platform with deterministic scoring, evidence-backed audits, and strict cost controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
