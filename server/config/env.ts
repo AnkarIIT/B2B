@@ -17,6 +17,9 @@ const serverEnvSchema = z.object({
   SQL_ADMIN_USER: z.string().min(1).optional(),
   SQL_ADMIN_PASSWORD: z.string().min(1).optional(),
 
+  // Firebase Admin project id (server-side; client config uses VITE_FIREBASE_* vars)
+  FIREBASE_PROJECT_ID: z.string().min(1).optional(),
+
   // Invite-only initial owner restriction (optional; if unset, first authenticated user claims owner)
   INITIAL_OWNER_EMAIL: z.string().email().optional().or(z.literal('')),
 
