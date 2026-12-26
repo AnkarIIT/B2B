@@ -7,8 +7,9 @@ declare global {
 }
 
 /**
- * Lazy Cloud SQL PostgreSQL connection pool using discrete SQL_* parameters.
- * No startup probe and no reconnect/retry loops (prevents Cloud SQL Auth Proxy 429s).
+ * PostgreSQL connection pool using discrete SQL_* parameters.
+ * SSL is enabled only when PGSSL=true (Neon/Supabase); Render internal and
+ * Cloud SQL connections do not need it.
  */
 export const createPool = () => {
   if (!global._postgresPool) {
@@ -19,6 +20,7 @@ export const createPool = () => {
       database: process.env['SQL_DB_NAME'],
       max: 10,
       connectionTimeoutMillis: 15000,
+      ssl: process.env['PGSSL'] === 'true' ? { rejectUnauthorized: false } : false,
     });
 
     global._postgresPool.on('error', (err) => {
